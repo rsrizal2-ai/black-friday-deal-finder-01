@@ -1,0 +1,6 @@
+[
+  { "file": "1-deals.png", "path": "/", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "2-tvs-filtered.png", "path": "/?cat=TVs&min=40", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "3-genuine-lows.png", "path": "/?signal=GENUINE LOW", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "4-deals-phone.png", "path": "/", "viewport": { "width": 390, "height": 844 } }
+]

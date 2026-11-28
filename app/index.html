@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueTag Deals — Real Black Friday Deals, Honestly Graded</title>
+<meta name="description" content="37 real Black Friday and Cyber Monday deals, each checked against its source on 28 Nov 2026 and graded: genuine low, strong, routine, or inflated.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="brand"><span class="tag-mark">✓</span> TrueTag <span class="brand-accent">Deals</span></div>
+  <h1>Real Black Friday deals.<br>Honestly graded.</h1>
+  <p class="sub">Every price below was read at its store or in a named deals source on <strong>28 Nov 2026</strong> — and every deal carries a signal: is it a genuine low, a strong price, a routine sale, or an inflated one?</p>
+  <div class="search-row">
+    <input id="search" type="search" placeholder="Search deals — try “OLED”, “Dyson”, “AirPods”…" aria-label="Search deals">
+    <select id="sort" aria-label="Sort deals">
+      <option value="discount">Sort: biggest discount %</option>
+      <option value="saving">Sort: biggest saving $</option>
+      <option value="price-low">Sort: price, low to high</option>
+      <option value="price-high">Sort: price, high to low</option>
+    </select>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section class="filters" aria-label="Filters">
+  <div class="filter-block"><span class="filter-label">Category</span><div class="chips" id="cat-chips"></div></div>
+  <div class="filter-block"><span class="filter-label">Store</span><div class="chips" id="store-chips"></div></div>
+  <div class="filter-block"><span class="filter-label">Min. discount</span><div class="chips" id="disc-chips"></div></div>
+  <div class="filter-block"><span class="filter-label">Signal</span><div class="chips" id="signal-chips"></div></div>
+</section>
+
+<main>
+  <p class="result-line" id="result-line"></p>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No deals match those filters. Loosen a chip or clear the search — every deal here is real, so the board is never padded.</p>
+</main>
+
+<section class="how">
+  <h2>How TrueTag grades a deal</h2>
+  <div class="how-grid">
+    <div><span class="badge b-genuine">GENUINE LOW</span><p>A new or record low, or an unusually deep cut on a real list price. Buy without homework.</p></div>
+    <div><span class="badge b-strong">STRONG</span><p>A real, worthwhile discount on a real usual price. Worth buying if you wanted it anyway.</p></div>
+    <div><span class="badge b-routine">ROUTINE</span><p>The price is real, but the cut is small or returns every sale season. No rush.</p></div>
+    <div><span class="badge b-inflated">INFLATED</span><p>The headline % flatters it: the “was” price was raised or is rarely charged. Judge the dollars, not the percent.</p></div>
+  </div>
+  <p class="method">Method: prices were checked on 28 Nov 2026 (Black Friday weekend, sales running to Cyber Monday) against retailer-naming deals roundups — The Shortcut, CNN Underscored, Popular Science, PCMag, Slickdeals, Product Bible, TradingView/Benzinga and others. Each card names its source. Prices move fast on Black Friday weekend; tap through to the store to confirm before you buy.</p>
+</section>
+
+<footer>TrueTag Deals — an original, independent deal finder. Not affiliated with any store named here. Prices checked 28 Nov 2026, 10:00 WITA.</footer>
+</body>
+</html>
